@@ -1,6 +1,7 @@
 {
     "branch": "PHP-8.4",
     "Zend\/bench.php": {
+<<<<<<< Updated upstream
         "instructions": "2241171496"
     },
     "Zend\/bench.php JIT": {
@@ -17,5 +18,23 @@
     },
     "Wordpress 6.2 JIT": {
         "instructions": "94689776"
+=======
+        "instructions": "2241171467"
+    },
+    "Zend\/bench.php JIT": {
+        "instructions": "604517129"
+    },
+    "Symfony Demo 2.2.3": {
+        "instructions": "40069882"
+    },
+    "Symfony Demo 2.2.3 JIT": {
+        "instructions": "34832204"
+    },
+    "Wordpress 6.2": {
+        "instructions": "123740605"
+    },
+    "Wordpress 6.2 JIT": {
+        "instructions": "94683706"
+>>>>>>> Stashed changes
     }
 }
