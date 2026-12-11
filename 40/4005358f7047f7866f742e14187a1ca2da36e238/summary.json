@@ -1,0 +1,21 @@
+{
+    "branch": "master",
+    "Zend\/bench.php": {
+        "instructions": "2239309430"
+    },
+    "Zend\/bench.php JIT": {
+        "instructions": "606952908"
+    },
+    "Symfony Demo 2.2.3": {
+        "instructions": "39151419"
+    },
+    "Symfony Demo 2.2.3 JIT": {
+        "instructions": "33445046"
+    },
+    "Wordpress 6.2": {
+        "instructions": "124360298"
+    },
+    "Wordpress 6.2 JIT": {
+        "instructions": "94644494"
+    }
+}
